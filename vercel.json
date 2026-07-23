@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://cdn.slicedrive.com/$1"
+    }
+  ]
+}
